@@ -2,7 +2,6 @@ import streamlit as st
 import matplotlib.pyplot as plt
 import matplotlib.patches as patches
 import numpy as np
-import japanize_matplotlib
 
 # --- 0. 図形描画関数 (変更なしのため省略・前のコードと同じものを使用) ---
 
@@ -1181,4 +1180,5 @@ else:
 if st.session_state.hint_count > 0:
     st.info("💡 ヒント")
     for i in range(st.session_state.hint_count):
+
         st.write(f"・{data['hints'][i]}")
